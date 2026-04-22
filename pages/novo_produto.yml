@@ -1,0 +1,4 @@
+name: novo produto
+url: /produtos/novo
+elements:
+  nome: "#nome"

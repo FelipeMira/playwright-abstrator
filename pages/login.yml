@@ -1,0 +1,8 @@
+name: "login"
+url: "/login"
+elements:
+  "campo usuário": "#username"
+  "campo senha": "#password"
+  "botão entrar": "#btn-login"
+  "mensagem de erro": ".error-message"
+  "link esqueci a senha": "a[href='/forgot-password']"

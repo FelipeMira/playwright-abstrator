@@ -1,0 +1,4 @@
+name: cadastrar novo produto
+steps:
+  - estou na página de novo produto
+  - digito \"teste\" no elemento \"nome\"

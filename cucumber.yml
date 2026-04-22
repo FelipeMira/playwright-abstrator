@@ -1,0 +1,15 @@
+default:
+  paths:
+    - features/**/*.feature
+  requireModule:
+    - ts-node/register
+  require:
+    - src/core/world.ts
+    - src/core/hooks.ts
+    - src/steps/**/*.steps.ts
+  format:
+    - progress-bar
+    - "json:results/cucumber-report.json"
+  worldParameters:
+    baseUrl: "http://localhost:4200"
+    headless: true

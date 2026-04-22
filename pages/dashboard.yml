@@ -1,0 +1,7 @@
+name: "dashboard"
+url: "/dashboard"
+elements:
+  "título de boas-vindas": "h1.welcome"
+  "menu lateral": "nav.sidebar"
+  "botão sair": "button[data-action='logout']"
+  "nome do usuário": ".user-display-name"

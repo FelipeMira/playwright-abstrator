@@ -1,0 +1,6 @@
+name: "autenticar como admin"
+steps:
+  - "estou na página \"login\""
+  - "digito \"admin\" no elemento \"campo usuário\""
+  - "digito \"admin123\" no elemento \"campo senha\""
+  - "clico no elemento \"botão entrar\""
